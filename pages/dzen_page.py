@@ -8,4 +8,5 @@ class DzenPage(BasePage):
 
     @allure.step('Проверка отображения кнопки "Главная" на странице "Дзен"')
     def check_element_main_button(self):
-        return WebDriverWait(self.driver, 5).until(EC.presence_of_element_located(DzenPageLocators.main_button_dzen)) 
+        self.find_and_wait_locator(DzenPageLocators.main_button_dzen)
+        return self.check_element(DzenPageLocators.main_button_dzen)  # return WebDriverWait(self.driver, 5).until(EC.presence_of_element_located(DzenPageLocators.main_button_dzen)) 

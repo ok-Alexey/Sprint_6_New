@@ -5,6 +5,9 @@
 # Created by https://www.toptal.com/developers/gitignore/api/windows,visualstudiocode
 # Edit at https://www.toptal.com/developers/gitignore?templates=windows,visualstudiocode
 
+# Необходимо исправить: эта директория лишняя в проекте. Необходимо убрать её из ветки и добавить в .gitignore в корне проекта
+__pycache__/
+
 ### VisualStudioCode ###
 .vscode/*
 !.vscode/settings.json

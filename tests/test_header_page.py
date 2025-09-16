@@ -31,7 +31,6 @@ class TestMainPage:
         dzen_page = DzenPage(driver)
         header_page.yandex_logo_click()
         header_page.go_to_new_tab()
-        time.sleep(5)
         current_url = header_page.get_current_url()
         assert current_url == Urls.DZEN_URL and dzen_page.check_element_main_button()
 
@@ -44,6 +43,5 @@ class TestMainPage:
     def test_compliance(self, driver, question_locator, question_text_locator, expected_question_text):
         home_page = HomePage(driver)
         text = home_page.get_text_question(question_locator, question_text_locator)
-        time.sleep(5)
         assert text == expected_question_text
         

@@ -17,7 +17,7 @@ class HomePageHeaderLocators:
 class HomePageLocators:
     
     home_page_title = (By.XPATH, ".//div[@class = 'Home_Header__iJKdX']")
-    order_button = (By.XPATH, "(//button[text() = 'Заказать'])[2]")
+    order_button = (By.XPATH, "//button[@class = 'Button_Button__ra12g Button_Middle__1CSJM']") # "//button[@class = 'Button_Button__ra12g Button_Middle__1CSJM']" "(//button[text() = 'Заказать'])[2]"
     accept_cookies_button = (By.XPATH, "//button[@id = 'rcc-confirm-button']")
     questions_title = (By.XPATH, "//div[text() = 'Вопросы о важном']")
 
